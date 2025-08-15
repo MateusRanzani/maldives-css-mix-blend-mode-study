@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-image: url("./images/maldives.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+h1 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 50vw;
+  height: 100vh;
+  background-color: #fff;
+  mix-blend-mode: screen;
+}
+
+h1 span {
+  position: absolute;
+  top: 50%;
+  left: -19px;
+  width: 100vw;
+  height: 100vh;
+  transform: translateY(-50%);
+
+  display: grid;
+  place-content: center;
+  font-family: Poppins, sans-serif;
+  color: #fff;
+  font-size: 230px;
+  font-weight: 800;
+  mix-blend-mode: difference;
+}
